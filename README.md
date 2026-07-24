@@ -22,8 +22,9 @@
 - Kotlin
 - Jetpack Compose
 - MVVM (ViewModel + StateFlow)
-- [mXparser](http://mathparser.org/) — библиотека для вычисления математических выражений
+- [mXparser](http://mathparser.org/) - библиотека для вычисления математических выражений
 - Gradle (Kotlin DSL)
+- Figma
 
 ## 🚀 Запуск проекта
 
